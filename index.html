@@ -21,21 +21,33 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+/* Class the document before first paint so motion can be skipped
+   without hiding the page from anyone who has JavaScript off. */
+(function(){
+  document.documentElement.classList.add('js');
+  try{
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (sessionStorage.getItem('bba-arrived') === '1') return;
+    document.documentElement.classList.add('show-arrival');
+  }catch(e){}
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Elevator Repair NYC, Westchester &amp; New Jersey | BBA Elevator</title>
-<meta name="description" content="24/7 elevator repair, maintenance and modernization across NYC, Westchester and New Jersey. Licensed mechanics, non-proprietary parts. Call (646) 494-4476.">
-<link rel="canonical" href="https://bbaelevator.com/">
+<meta name="description" content="24/7 elevator repair, maintenance and modernization across NYC, Westchester and New Jersey. Fast response, on site at management's earliest convenience. Call (646) 494-4476.">
+<link rel="canonical" href="https://www.bbaelevator.com/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="theme-color" content="#06080B">
+<meta name="theme-color" content="#0C1014">
 
 <!-- ---- Open Graph (Facebook, LinkedIn, iMessage, WhatsApp) ---- -->
 <meta property="og:site_name" content="BBA Elevator">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://bbaelevator.com/">
+<meta property="og:url" content="https://www.bbaelevator.com/">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="Elevator Repair NYC, Westchester &amp; New Jersey | BBA Elevator">
-<meta property="og:description" content="Repair, maintenance, modernization, installation, testing and violation removal. 24/7 emergency response across New York and New Jersey.">
-<meta property="og:image" content="https://bbaelevator.com/social-card.png">
+<meta property="og:description" content="Repair, maintenance, modernization, installation, testing and violation removal. 24/7 emergency response across New York and New Jersey, on site at management's earliest convenience.">
+<meta property="og:image" content="https://www.bbaelevator.com/social-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="BBA Elevator — elevator service for NYC, Westchester and New Jersey">
@@ -43,8 +55,8 @@
 <!-- ---- Twitter / X ---- -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Elevator Repair NYC, Westchester &amp; New Jersey | BBA Elevator">
-<meta name="twitter:description" content="24/7 elevator repair, maintenance and modernization. Licensed mechanics, non-proprietary parts.">
-<meta name="twitter:image" content="https://bbaelevator.com/social-card.png">
+<meta name="twitter:description" content="24/7 elevator repair, maintenance and modernization. Fast response at management's earliest convenience. Licensed mechanics, non-proprietary parts.">
+<meta name="twitter:image" content="https://www.bbaelevator.com/social-card.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22%3E%3Cdefs%3E%3ClinearGradient%20id=%22g%22%20x1=%22.05%22%20y1=%220%22%20x2=%22.35%22%20y2=%221%22%3E%3Cstop%20offset=%220%22%20stop-color=%22%23F7DC93%22/%3E%3Cstop%20offset=%22.4%22%20stop-color=%22%23E7B851%22/%3E%3Cstop%20offset=%221%22%20stop-color=%22%23D9A63F%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%22100%22%20height=%22100%22%20rx=%2218%22%20fill=%22%2307090C%22/%3E%3Cpath%20fill=%22url(%23g)%22%20fill-rule=%22evenodd%22%20d=%22M65.2%2082.9C65.0%2082.7%2057.0%2066.8%2056.4%2065.5C56.2%2064.9%2056.2%2064.9%2056.5%2065.2C56.7%2065.6%2056.8%2065.6%2056.8%2065.3C56.8%2064.4%2056.9%2064.1%2057.3%2063.8C58.3%2063.1%2058.3%2063.0%2058.3%2061.9C58.2%2061.4%2058.3%2060.9%2058.3%2060.9C58.3%2060.9%2058.6%2061.4%2059.0%2062.1C59.3%2062.7%2059.6%2063.2%2059.6%2063.2C59.7%2063.1%2055.9%2055.7%2051.3%2047.0C49.8%2044.2%2047.4%2039.6%2046.0%2036.8C43.6%2032.4%2042.7%2030.8%2043.1%2031.7C43.2%2032.0%2039.3%2039.5%2035.7%2045.7C35.1%2046.7%2034.6%2047.6%2034.6%2047.6C34.6%2047.8%2031.5%2052.9%2031.3%2053.1C31.0%2053.5%2027.8%2059.2%2025.4%2063.8C24.8%2064.8%2023.7%2067.0%2022.8%2068.6C21.1%2071.7%2017.5%2078.6%2016.8%2079.9L16.3%2080.7L16.4%2073.7C16.4%2068.2%2016.5%2066.4%2016.7%2065.1C17.0%2063.3%2017.0%2061.0%2016.6%2059.0C16.4%2058.3%2016.3%2057.1%2016.3%2056.1C16.3%2054.5%2016.4%2054.4%2016.9%2053.4C17.4%2052.5%2019.6%2048.3%2024.7%2038.6C25.7%2036.6%2027.8%2032.6%2029.3%2029.7C32.5%2023.5%2034.2%2020.4%2035.2%2018.8C35.6%2018.1%2035.9%2017.4%2035.9%2017.3C35.9%2017.0%2036.5%2017.0%2043.2%2017.0L50.5%2017.0L51.1%2018.1C51.5%2018.8%2053.4%2022.5%2055.4%2026.5C57.5%2030.4%2059.9%2035.1%2060.9%2037.0C61.9%2038.9%2063.6%2042.2%2064.8%2044.4C65.9%2046.7%2067.3%2049.3%2067.8%2050.3C68.3%2051.4%2069.8%2054.4%2071.1%2057.1C72.4%2059.8%2074.7%2064.5%2076.2%2067.5C80.5%2075.8%2083.7%2082.3%2083.7%2082.7C83.7%2083.0%2083.5%2083.0%2074.5%2083.0C69.5%2083.0%2065.3%2082.9%2065.2%2082.9ZM60.2%2064.1C60.1%2063.9%2060.0%2063.8%2059.9%2063.8C59.9%2063.8%2059.9%2063.9%2060.0%2064.1C60.1%2064.3%2060.3%2064.4%2060.3%2064.4C60.4%2064.4%2060.3%2064.3%2060.2%2064.1ZM40.5%2026.5C39.4%2024.4%2038.5%2022.6%2038.4%2022.5C38.3%2022.4%2038.6%2023.1%2039.1%2024.0C40.0%2025.8%2040.1%2026.0%2039.8%2025.9C39.7%2025.8%2039.7%2025.9%2039.7%2026.0C39.8%2026.2%2039.9%2026.3%2040.0%2026.1C40.0%2026.0%2040.5%2026.8%2041.2%2028.1C41.8%2029.3%2042.4%2030.3%2042.4%2030.3C42.5%2030.3%2041.6%2028.6%2040.5%2026.5ZM38.7%2023.7C38.6%2023.5%2038.5%2023.4%2038.5%2023.4C38.5%2023.4%2038.4%2023.5%2038.4%2023.7C38.4%2023.8%2038.5%2023.9%2038.6%2023.9C38.7%2023.9%2038.7%2023.8%2038.7%2023.7ZM37.8%2021.1C37.6%2020.7%2037.4%2020.4%2037.4%2020.4C37.4%2020.4%2037.3%2020.6%2037.3%2020.9C37.3%2021.2%2037.4%2021.3%2037.4%2021.2C37.5%2021.1%2037.6%2021.2%2037.7%2021.5C37.9%2021.7%2038.0%2021.9%2038.0%2021.8C38.1%2021.8%2038.0%2021.4%2037.8%2021.1ZM36.4%2018.5C36.1%2018.0%2035.9%2017.8%2036.0%2018.0C36.1%2018.2%2036.0%2018.4%2035.9%2018.3C35.8%2018.2%2035.7%2018.3%2035.7%2018.5C35.6%2018.6%2035.7%2018.8%2035.8%2018.9C36.1%2019.1%2036.3%2019.0%2036.2%2018.6C36.1%2018.3%2036.1%2018.3%2036.2%2018.6C36.3%2018.7%2036.4%2018.9%2036.3%2019.1C36.2%2019.2%2036.3%2019.2%2036.4%2019.1C36.5%2019.1%2036.6%2019.2%2036.7%2019.3C36.7%2019.5%2036.8%2019.5%2036.8%2019.5C36.9%2019.5%2036.7%2019.0%2036.4%2018.5Z%22/%3E%3Cpath%20fill=%22%238A6626%22%20fill-rule=%22evenodd%22%20d=%22M65.2%2082.9C65.1%2082.8%2063.1%2079.0%2060.8%2074.4C56.7%2066.3%2056.7%2066.1%2056.8%2065.3C56.8%2064.9%2056.9%2064.4%2056.9%2064.3C56.9%2064.2%2057.1%2064.0%2057.3%2063.8C57.5%2063.6%2057.9%2063.3%2058.1%2063.1C58.6%2062.7%2059.7%2062.6%2059.6%2063.1C59.5%2063.2%2059.5%2063.3%2059.7%2063.2C59.9%2063.1%2059.9%2063.1%2059.8%2063.3C59.7%2063.5%2059.8%2063.6%2059.9%2063.5C60.0%2063.4%2060.1%2063.5%2060.0%2063.6C59.9%2063.8%2060.0%2064.0%2060.2%2064.2C60.3%2064.4%2060.4%2064.4%2060.3%2064.3C60.2%2064.1%2060.2%2064.1%2060.4%2064.2C60.5%2064.2%2060.5%2064.4%2060.5%2064.5C60.4%2064.7%2060.5%2064.7%2060.6%2064.7C60.7%2064.6%2060.7%2064.6%2060.7%2064.8C60.6%2065.0%2060.7%2065.0%2060.9%2065.0C61.1%2064.9%2061.4%2065.5%2062.5%2067.5C63.2%2068.9%2064.4%2071.1%2065.0%2072.4C68.6%2079.0%2070.0%2081.9%2070.0%2082.4L70.0%2083.0L67.7%2083.0C66.4%2083.0%2065.3%2082.9%2065.2%2082.9ZM16.4%2067.7C16.4%2067.2%2016.6%2066.1%2016.7%2065.1C17.0%2063.2%2017.0%2061.2%2016.6%2059.1C16.4%2058.4%2016.3%2057.7%2016.3%2057.7C16.3%2057.6%2016.7%2057.5%2017.1%2057.5C17.9%2057.5%2018.1%2057.7%2018.4%2059.1C18.5%2059.6%2018.7%2060.1%2018.8%2060.2C19.3%2060.8%2019.6%2062.2%2019.4%2063.6C19.3%2065.1%2019.1%2066.1%2018.9%2066.1C18.8%2066.1%2018.6%2066.6%2018.4%2067.1C18.0%2068.4%2017.9%2068.5%2017.0%2068.5L16.3%2068.5L16.4%2067.7ZM35.6%2041.9C35.5%2041.6%2035.2%2041.2%2035.0%2040.9C34.7%2040.6%2034.6%2040.3%2034.6%2040.3C34.6%2040.2%2034.2%2039.8%2033.7%2039.3C33.2%2038.8%2032.9%2038.4%2032.9%2038.4C32.9%2038.3%2032.6%2038.0%2032.3%2037.7C32.0%2037.4%2031.7%2037.1%2031.7%2037.0C31.7%2036.9%2031.5%2036.7%2031.3%2036.6C31.2%2036.4%2031.0%2036.2%2031.0%2036.1C31.0%2035.8%2030.5%2035.2%2030.2%2035.2C30.1%2035.2%2029.2%2034.3%2029.2%2034.1C29.2%2034.0%2028.9%2033.8%2028.6%2033.5C28.3%2033.2%2028.1%2032.9%2028.1%2032.5C28.1%2032.0%2030.6%2027.0%2033.7%2021.4L35.0%2018.9L35.7%2018.9C36.2%2018.9%2036.5%2019.0%2036.6%2019.2C36.7%2019.4%2036.8%2019.5%2036.9%2019.5C37.1%2019.3%2037.3%2019.8%2037.1%2020.1C37.1%2020.2%2037.1%2020.2%2037.2%2020.1C37.4%2020.1%2037.4%2020.2%2037.4%2020.7C37.3%2021.1%2037.4%2021.3%2037.4%2021.3C37.5%2021.3%2037.7%2021.4%2037.8%2021.6C37.9%2021.7%2038.0%2021.9%2038.1%2021.8C38.2%2021.8%2038.3%2021.8%2038.3%2021.8C38.3%2021.9%2038.3%2022.2%2038.4%2022.4C38.4%2022.6%2038.5%2023.1%2038.5%2023.4C38.5%2023.9%2038.5%2023.9%2038.9%2023.8C39.1%2023.8%2039.2%2023.8%2039.2%2023.9C39.1%2024.0%2039.3%2024.4%2039.4%2024.8C39.6%2025.1%2039.8%2025.5%2039.8%2025.7C39.7%2026.1%2039.8%2026.2%2040.2%2026.2C40.4%2026.2%2040.5%2026.3%2040.5%2026.4C40.5%2026.6%2042.3%2030.3%2042.4%2030.3C42.5%2030.3%2042.5%2030.2%2042.4%2030.1C42.3%2030.0%2042.3%2030.0%2042.5%2030.1C42.6%2030.1%2042.6%2030.3%2042.6%2030.4C42.5%2030.6%2042.6%2030.6%2042.7%2030.6C42.8%2030.5%2042.8%2030.5%2042.8%2030.7C42.7%2030.9%2042.7%2031.0%2042.8%2030.9C42.9%2030.9%2043.0%2031.2%2043.0%2031.6C43.0%2032.1%2042.7%2032.8%2041.0%2036.1C39.9%2038.2%2038.7%2040.4%2038.3%2041.1L37.6%2042.2L36.7%2042.3C35.8%2042.3%2035.8%2042.3%2035.6%2041.9Z%22/%3E%3Cpath%20fill=%22%23FFF%22%20fill-rule=%22evenodd%22%20d=%22M37.0%2074.0C34.3%2069.9%2032.1%2066.5%2032.1%2066.3C32.0%2066.2%2033.8%2066.1%2042.0%2066.1C49.9%2066.1%2052.0%2066.2%2051.9%2066.3C51.9%2066.5%2042.3%2081.0%2042.0%2081.4C41.9%2081.4%2039.7%2078.1%2037.0%2074.0ZM32.4%2058.7C32.5%2058.5%2041.1%2044.6%2041.7%2043.8C41.9%2043.4%2041.4%2042.7%2046.3%2050.5C47.7%2052.7%2049.4%2055.5%2050.1%2056.6C50.8%2057.7%2051.4%2058.8%2051.4%2058.9C51.4%2059.0%2048.5%2059.0%2041.9%2059.0C32.9%2059.0%2032.3%2059.0%2032.4%2058.7Z%22/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -66,7 +78,7 @@
   click your listing, press Share -> Copy link.
 
   Then, in your Google Business Profile, set the website field
-  to exactly  https://bbaelevator.com/  (with the trailing
+  to exactly  https://www.bbaelevator.com/  (with the trailing
   slash). Matching both directions is what tells Google the
   listing and the site are the same business — it is the single
   biggest local-ranking signal you can add.
@@ -78,17 +90,17 @@
   "@graph": [
     {
       "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
-      "@id": "https://bbaelevator.com/#business",
+      "@id": "https://www.bbaelevator.com/#business",
       "name": "BBA Elevator",
-      "url": "https://bbaelevator.com/",
-      "description": "Elevator repair, maintenance, modernization, installation, testing and violation removal for buildings in New York City, Westchester and New Jersey. 24/7 emergency response.",
+      "url": "https://www.bbaelevator.com/",
+      "description": "Elevator repair, maintenance, modernization, installation, testing and violation removal for buildings in New York City, Westchester and New Jersey. 24/7 emergency response, on site at management's earliest convenience.",
       "slogan": "Built to move you",
       "telephone": "+1-646-494-4476",
       "email": "office@bbaelevator.com",
-      "image": "https://bbaelevator.com/social-card.png",
+      "image": "https://www.bbaelevator.com/social-card.png",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://bbaelevator.com/social-card.png",
+        "url": "https://www.bbaelevator.com/social-card.png",
         "width": 1200,
         "height": 630
       },
@@ -172,41 +184,41 @@
         "@type": "OfferCatalog",
         "name": "Elevator services",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency elevator repair", "serviceType": "Emergency elevator repair", "description": "24/7 response for cars out of service, entrapments, door faults and controller failures.", "provider": { "@id": "https://bbaelevator.com/#business" } } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Preventive maintenance", "serviceType": "Elevator maintenance", "description": "Scheduled maintenance contracts with written visit records for passenger and freight elevators.", "provider": { "@id": "https://bbaelevator.com/#business" } } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Elevator modernization", "serviceType": "Elevator modernization", "description": "Controller, door operator, fixture and machine upgrades using non-proprietary equipment.", "provider": { "@id": "https://bbaelevator.com/#business" } } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New elevator installation", "serviceType": "Elevator installation", "description": "New passenger, freight and residential elevator installation.", "provider": { "@id": "https://bbaelevator.com/#business" } } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Testing and inspection", "serviceType": "Elevator testing and inspection", "description": "Periodic testing, witnessing and the filings that follow.", "provider": { "@id": "https://bbaelevator.com/#business" } } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Violation removal", "serviceType": "Elevator violation removal", "description": "Correcting outstanding elevator violations and clearing them off the record.", "provider": { "@id": "https://bbaelevator.com/#business" } } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Emergency elevator repair", "serviceType": "Emergency elevator repair", "description": "24/7 response for cars out of service, entrapments, door faults and controller failures.", "provider": { "@id": "https://www.bbaelevator.com/#business" } } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Preventive maintenance", "serviceType": "Elevator maintenance", "description": "Scheduled maintenance contracts with written visit records for passenger and freight elevators.", "provider": { "@id": "https://www.bbaelevator.com/#business" } } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Elevator modernization", "serviceType": "Elevator modernization", "description": "Controller, door operator, fixture and machine upgrades using non-proprietary equipment.", "provider": { "@id": "https://www.bbaelevator.com/#business" } } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "New elevator installation", "serviceType": "Elevator installation", "description": "New passenger, freight and residential elevator installation.", "provider": { "@id": "https://www.bbaelevator.com/#business" } } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Testing and inspection", "serviceType": "Elevator testing and inspection", "description": "Periodic testing, witnessing and the filings that follow.", "provider": { "@id": "https://www.bbaelevator.com/#business" } } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Violation removal", "serviceType": "Elevator violation removal", "description": "Correcting outstanding elevator violations and clearing them off the record.", "provider": { "@id": "https://www.bbaelevator.com/#business" } } }
         ]
       }
     },
     {
       "@type": "WebSite",
-      "@id": "https://bbaelevator.com/#website",
-      "url": "https://bbaelevator.com/",
+      "@id": "https://www.bbaelevator.com/#website",
+      "url": "https://www.bbaelevator.com/",
       "name": "BBA Elevator",
       "inLanguage": "en-US",
-      "publisher": { "@id": "https://bbaelevator.com/#business" }
+      "publisher": { "@id": "https://www.bbaelevator.com/#business" }
     },
     {
       "@type": "WebPage",
-      "@id": "https://bbaelevator.com/#webpage",
-      "url": "https://bbaelevator.com/",
+      "@id": "https://www.bbaelevator.com/#webpage",
+      "url": "https://www.bbaelevator.com/",
       "name": "Elevator Repair NYC, Westchester & New Jersey | BBA Elevator",
       "description": "24/7 elevator repair, maintenance and modernization across NYC, Westchester and New Jersey.",
       "inLanguage": "en-US",
-      "isPartOf": { "@id": "https://bbaelevator.com/#website" },
-      "about": { "@id": "https://bbaelevator.com/#business" },
+      "isPartOf": { "@id": "https://www.bbaelevator.com/#website" },
+      "about": { "@id": "https://www.bbaelevator.com/#business" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
-        "url": "https://bbaelevator.com/social-card.png"
+        "url": "https://www.bbaelevator.com/social-card.png"
       }
     },
     {
       "@type": "FAQPage",
-      "@id": "https://bbaelevator.com/#faq",
-      "isPartOf": { "@id": "https://bbaelevator.com/#webpage" },
+      "@id": "https://www.bbaelevator.com/#faq",
+      "isPartOf": { "@id": "https://www.bbaelevator.com/#webpage" },
       "mainEntity": [
         {
           "@type": "Question",
@@ -269,7 +281,7 @@
           "name": "How quickly can you get to a building with a car out of service?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Call the emergency line and we will tell you honestly when a mechanic can be on site. Entrapments are dispatched first, then cars that are down entirely, then everything else. We treat downtime as the emergency it is."
+            "text": "Call the emergency line at (646) 494-4476. BBA Elevator will say honestly when a mechanic can be on site and will get there at management's earliest convenience. Entrapments are dispatched first, then cars that are down entirely, then everything else. Downtime is treated as the emergency it is."
           }
         }
       ]
@@ -1244,6 +1256,212 @@ footer{ border-top:1px solid var(--line-soft); padding:52px 0 44px; }
   .he-car,.he-cw,.he-glow,.he-digits,.he-arw{ animation:none !important; }
   .he-arw{ opacity:.45; }
 }
+
+/* ═══════════════════════════════════════════════════════════════
+   REFINEMENT
+   Same page, read as a company: higher contrast, the hoistway
+   drawing kept off the type, services and regions as calm panels,
+   photographs that still look like photographs.
+   ═══════════════════════════════════════════════════════════════ */
+:root{
+  --ink:#0C1014; --ink-2:#141A21; --ink-3:#1C242D; --ink-4:#24303A;
+  --paper:#F7F4EE; --muted:#C5CCD4; --dim:#AEB6BF;
+  --brass:#D4A24A; --brass-lit:#F6D7A1; --brass-deep:#9A7040;
+  --line:rgba(247,244,238,.16); --line-soft:rgba(247,244,238,.1);
+}
+body{
+  font-weight:400; color:var(--paper); background:var(--ink);
+  font-size:17.5px; line-height:1.65;
+}
+body::after{ display:none; }
+h1{ font-size:clamp(2.55rem,5.6vw,5.35rem); letter-spacing:-.038em; line-height:.98; }
+h2{ font-size:clamp(1.9rem,3.6vw,3.15rem); letter-spacing:-.03em; }
+.lede{ color:#E7E2D6; font-weight:400; }
+.plate .name{ color:#B7C0C9; }
+
+/* Content is visible unless this visit is actually running the intro. */
+.arrival{ display:none; }
+html.show-arrival .arrival{ display:grid; }
+html.show-arrival .arrival[data-done="true"]{ display:none; }
+.w > i{ transform:none; }
+html.show-arrival body:not(.ready) .w > i{ transform:translateY(104%); }
+.hero-late{ opacity:1; transform:none; }
+html.show-arrival body:not(.ready) .hero-late{ opacity:0; transform:translateY(16px); }
+.rv{ opacity:1; transform:none; filter:none; }
+html.js .rv{ opacity:0; transform:translateY(18px); }
+html.js .rv.in{ opacity:1; transform:none; filter:none; }
+html.js .rv-blur{ filter:blur(6px); }
+html.js .rv-blur.in{ filter:none; }
+
+header{
+  background:rgba(12,16,20,.78);
+  backdrop-filter:blur(18px) saturate(1.25);
+  -webkit-backdrop-filter:blur(18px) saturate(1.25);
+  border-bottom-color:rgba(247,244,238,.08);
+  padding:14px 0;
+}
+header.stuck{ background:rgba(12,16,20,.92); }
+header.light,
+header.light.stuck{
+  background:rgba(232,227,214,.96);
+  color:#141821;
+  border-bottom-color:rgba(20,24,33,.14);
+}
+header.light nav.links a{ color:#4E5662; }
+header.light nav.links a:hover,
+header.light nav.links a[aria-current="true"]{ color:#141821; }
+header.light .mark .b{ color:#8A6122; }
+header.light .menu-btn{ color:#141821; border-color:rgba(20,24,33,.22); background:rgba(255,255,255,.45); }
+nav.links a{ color:#C5CCD4; letter-spacing:.12em; }
+.btn{ border-radius:8px; letter-spacing:.12em; font-weight:500; }
+.btn.sm{ border-radius:8px; }
+
+.hero{ justify-content:flex-end; padding-bottom:clamp(28px,4vw,48px); }
+.hero-scrim{
+  background:
+    linear-gradient(180deg, rgba(12,16,20,.55) 0%, rgba(12,16,20,.78) 38%, rgba(12,16,20,.94) 62%, var(--ink) 100%);
+}
+@media (max-width:1039px){
+  .hero{
+    display:flex; flex-direction:column; justify-content:flex-start;
+    min-height:auto; padding-top:78px; padding-bottom:36px;
+  }
+  .hero h1{ font-size:clamp(2.35rem,9vw,3.25rem); }
+  .hero-art{
+    position:relative; top:auto; left:auto; right:auto; bottom:auto;
+    height:118px; width:100%; opacity:.95;
+    -webkit-mask-image:linear-gradient(180deg, transparent, #000 14%, #000 72%, transparent);
+            mask-image:linear-gradient(180deg, transparent, #000 14%, #000 72%, transparent);
+  }
+  .hero-scrim{ display:none; }
+  .hero .wrap{ padding-top:2px; }
+  .hero .lede{ margin-top:16px; }
+  .hero .response-line{ margin-top:14px; }
+  .hero .hero-actions{ margin-top:16px; }
+  .hero-foot{ display:grid; grid-template-columns:1fr 1fr; margin-top:28px; }
+  .hero-foot div{ display:flex !important; border-bottom:1px solid var(--line-soft); font-size:10px; letter-spacing:.08em; }
+  .hero-foot div:nth-last-child(-n+2){ border-bottom:0; }
+}
+@media (min-width:1040px){
+  .hero{ display:flex; justify-content:center; min-height:100svh; padding-top:108px; }
+  .hero h1{ font-size:clamp(3.15rem,4.5vw,4.85rem); max-width:13ch; }
+  .hero .wrap{ max-width:min(760px, 58%); margin-left:0; margin-right:auto; }
+  .hero-art{
+    position:absolute; left:48%; top:56px; bottom:16px; right:0; width:auto; height:auto; opacity:1;
+    -webkit-mask-image:none; mask-image:none;
+  }
+  .hero-scrim{ display:block; }
+  .hero-scrim{
+    background:
+      linear-gradient(90deg, rgba(12,16,20,.98) 0%, rgba(12,16,20,.94) 40%, rgba(12,16,20,.4) 62%, rgba(12,16,20,.08) 100%),
+      linear-gradient(180deg, rgba(12,16,20,.4), transparent 18%, transparent 76%, var(--ink));
+  }
+}
+.response-line{
+  display:flex; align-items:flex-start; gap:10px; max-width:42rem;
+  margin:22px 0 0; padding:10px 14px 10px 12px;
+  border:1px solid rgba(209,74,49,.4); border-radius:12px;
+  background:rgba(209,74,49,.1);
+  font-family:var(--mono); font-size:11.5px; letter-spacing:.06em;
+  text-transform:uppercase; color:#F6D2C8; line-height:1.45;
+}
+.response-line .dot{
+  width:7px; height:7px; border-radius:50%; background:var(--signal); flex:none;
+  box-shadow:0 0 0 0 rgba(209,74,49,.55); animation:ping 2.2s ease-out infinite;
+}
+
+.ticker{ background:#10161C; }
+.ticker-track span{ color:#D5DBE2; }
+
+.figs{ gap:14px; background:transparent; border:0; }
+.fig{
+  background:var(--ink-2); border:1px solid var(--line); border-radius:14px;
+  padding:28px 24px;
+}
+.fig .d{ color:#C5CCD4; font-size:15.5px; }
+@media (min-width:760px){
+  .fig{ padding:32px 28px; }
+  .fig:first-child{ padding-left:28px; }
+}
+
+.rows{ border-top:0; display:grid; gap:12px; }
+.row{
+  background:linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.02));
+  border:1px solid var(--line); border-radius:14px;
+  padding:26px 24px; gap:12px 32px;
+}
+.row::before{
+  top:14px; bottom:14px; left:0; right:auto; width:2px; height:auto;
+  transform:scaleY(0); transform-origin:center top;
+}
+.row:hover{ background:rgba(255,255,255,.05); }
+.row:hover::before{ transform:scaleY(1); }
+.row p{ color:#D5DBE2; font-size:16px; max-width:62ch; }
+.row h3{ font-size:clamp(1.2rem,2vw,1.55rem); }
+@media (min-width:900px){
+  .row{ grid-template-columns:minmax(260px,.78fr) 1.25fr auto; align-items:center; padding:28px 32px; }
+}
+
+.sheet{ background:#E8E3D6; }
+.titleblock{ border-radius:10px; overflow:hidden; background:rgba(255,255,255,.42); }
+.drawing p{ color:#3E4652; }
+.chip{ background:rgba(255,255,255,.35); }
+
+.shot{ border-radius:14px; border-color:rgba(247,244,238,.14); }
+.shot img{
+  filter:saturate(.78) contrast(1.05) brightness(.94);
+  transform:scale(1.03);
+}
+.shot .frame::after{
+  opacity:.2;
+  background:linear-gradient(165deg, rgba(212,162,76,.55), rgba(12,16,20,.2) 72%);
+}
+.shot:hover img{ filter:saturate(.95) contrast(1.02) brightness(1); transform:scale(1.01); }
+.shot:hover .frame::after{ opacity:.06; }
+.note{ color:#D5DBE2; }
+
+@media (max-width:979px){
+  .proc-steps{ border-top:0; display:grid; gap:12px; }
+  .step{
+    background:var(--ink-2); border:1px solid var(--line); border-radius:14px;
+    padding:22px 20px; margin:0;
+  }
+}
+.step p{ color:#D5DBE2; }
+
+.areas{ gap:14px; background:transparent; border:0; }
+.area{
+  background:var(--ink-2); border:1px solid var(--line); border-radius:14px;
+  padding:28px 24px;
+}
+.area .s{ color:#D5DBE2; line-height:1.85; }
+@media (min-width:760px){
+  .area{ padding:32px 28px; }
+  .area:first-child{ padding-left:28px; }
+}
+
+.faq summary{ padding:22px 4px; }
+.faq summary:focus-visible{ outline:2px solid var(--brass-lit); outline-offset:3px; }
+.faq .a{ color:#D5DBE2; font-size:16.5px; }
+.faq a{ color:var(--brass-lit); }
+
+.contact{ background:#10161C; }
+.contact .lede a{ color:var(--brass-lit); border-bottom:1px solid rgba(246,215,161,.4); }
+input,select,textarea{
+  border-radius:8px; border-color:rgba(247,244,238,.18);
+  background:rgba(8,10,14,.72); font-weight:400;
+}
+.hall{ border-radius:14px; }
+.dl .v{ font-size:clamp(1.05rem,2vw,1.35rem); }
+
+.closer h2{ font-size:clamp(2rem,4.4vw,3.6rem); }
+footer{ background:#0A0D11; }
+.fnote{ color:#C5CCD4; line-height:1.9; }
+.fnote a{ color:#E7E2D6; }
+
+@media (prefers-reduced-motion:reduce){
+  .response-line .dot{ animation:none !important; }
+}
 </style>
 </head>
 <body>
@@ -1487,6 +1705,7 @@ footer{ border-top:1px solid var(--line-soft); padding:52px 0 44px; }
       <span class="w"><i class="ital">can’t&nbsp;wait.</i></span>
     </h1>
     <p class="lede hero-late d2">BBA Elevator repairs, maintains, modernizes and installs vertical transportation across New York and New Jersey. Licensed mechanics, non-proprietary equipment, and a phone that gets answered.</p>
+    <p class="response-line hero-late d2"><span class="dot" aria-hidden="true"></span>Fast response. On site at management’s earliest convenience.</p>
     <div class="hero-actions hero-late d2">
       <a class="btn" href="tel:+16464944476"><span class="ping"></span>Call (646) 494-4476</a>
       <a class="btn ghost" href="#contact">Request service</a>
@@ -1513,7 +1732,7 @@ footer{ border-top:1px solid var(--line-soft); padding:52px 0 44px; }
   <div class="wrap">
     <div class="rv rv-blur">
       <h2>Every building is a machine. This is the part that <span class="ital">moves</span>.</h2>
-      <p class="lede">One car out of service turns into complaints, violations, and a building that stops working. We treat downtime as the emergency it is — and we tell you honestly when a mechanic can be there.</p>
+      <p class="lede">One car out of service turns into complaints, violations, and a building that stops working. BBA Elevator treats downtime as the emergency it is, says honestly when a mechanic can be there, and gets to the job at management’s earliest convenience.</p>
     </div>
     <div class="figs">
       <div class="fig rv"><div class="v" data-count="24" data-suffix="/7">24/7</div><div class="k">Emergency line</div><div class="d">Answered by a person, every day of the year. Entrapments jump the queue.</div></div>
@@ -1538,7 +1757,7 @@ footer{ border-top:1px solid var(--line-soft); padding:52px 0 44px; }
           <span class="ico" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"><path d="M16 3v6M16 23v6M3 16h6M23 16h6M7.5 7.5l4.2 4.2M20.3 20.3l4.2 4.2M24.5 7.5l-4.2 4.2M11.7 20.3l-4.2 4.2"/><circle cx="16" cy="16" r="5"/></svg></span>
           <h3>Emergency repair</h3>
         </div>
-        <p>Entrapments, shutdowns, door faults, controller failures. We find the actual cause, carry common parts, and get the car back in service instead of resetting it and leaving.</p>
+        <p>Entrapments, shutdowns, door faults, controller failures. BBA Elevator finds the actual cause, carries common parts, and gets the car back in service instead of resetting it and leaving. The crew is dispatched quickly and arrives at management’s earliest convenience.</p>
         <span class="tag now">Dispatched now</span>
       </article>
 
@@ -1852,7 +2071,7 @@ footer{ border-top:1px solid var(--line-soft); padding:52px 0 44px; }
   <div class="wrap">
     <div class="shead rv">
       <div class="plate"><span class="num">7</span><span class="name"><b>Questions</b></span><span class="ln"></span></div>
-      <h2>The things costumers ask us first.</h2>
+      <h2>The things customers ask first.</h2>
     </div>
     <div class="faq rv">
       <details>
@@ -1885,7 +2104,7 @@ footer{ border-top:1px solid var(--line-soft); padding:52px 0 44px; }
       </details>
       <details>
         <summary><span class="q">How quickly can you get to a building with a car out of service?</span><span class="pm" aria-hidden="true"></span></summary>
-        <div class="a">Call the emergency line and we will tell you honestly when a mechanic can be on site. Entrapments are dispatched first, then cars that are down entirely, then everything else. We treat downtime as the emergency it is.</div>
+        <div class="a">Call the emergency line at <a href="tel:+16464944476">(646) 494-4476</a>. BBA Elevator will say honestly when a mechanic can be on site and will get there at management’s earliest convenience. Entrapments are dispatched first, then cars that are down entirely, then everything else. Downtime is treated as the emergency it is.</div>
       </details>
     </div>
   </div>
@@ -1897,7 +2116,7 @@ footer{ border-top:1px solid var(--line-soft); padding:52px 0 44px; }
     <div class="shead rv">
       <div class="plate"><span class="num">8</span><span class="name"><b>Contact</b></span><span class="ln"></span></div>
       <h2>Tell us what the elevator is doing.</h2>
-      <p class="lede">For a car that is down or an entrapment, call. For quotes, maintenance contracts and surveys, either works.</p>
+      <p class="lede">For a car that is down or an entrapment, call. BBA Elevator responds quickly and schedules the visit at management’s earliest convenience. For quotes, maintenance contracts and surveys, the phone or <a href="mailto:office@bbaelevator.com">office@bbaelevator.com</a> both reach the office.</p>
     </div>
 
     <div class="cgrid">
